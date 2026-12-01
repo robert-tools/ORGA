@@ -4,7 +4,7 @@
 
 ```nunjucks
 {# defaults #}
-{% set component = "atom.text" %}
+{% set component_id = "atom.text" %}
 {% set tag = params.tag or "span" %}
 {% set text = (params.prefix or "") ~ params.text ~ (params.suffix or "") %}
 
@@ -15,7 +15,7 @@
 {# attributes #}
 {% set id = params.id | addAttribute('id') %}
 {% set css = (css_base ~ " " ~ css_modifier) | trim | addAttribute('class') %}
-{% set atomic = component | addAttribute('data-component') %}
+{% set atomic = component_id | addAttribute('data-component') %}
 
 {% set attrs = id ~ " " ~ css ~ " " ~ atomic %}
 
