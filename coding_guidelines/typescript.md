@@ -1,5 +1,7 @@
 # Typescript
 
+- KISS to keep it human readable
+
 ## JSDOC
 
 ### imports
@@ -33,3 +35,4 @@ export { someFn }
  * @param {string[]} names ➡️ a names array
  * @returns {boolean} 📤 a result
  */
+```

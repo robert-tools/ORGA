@@ -29,4 +29,8 @@ Some description.
 ### 🗃️ API changes
 
 - add: someFn
+
+### ⚠️ dependencies
+
+- add external dev dependency `@xterm/headless` to emulate the terminal in tests
 ``````
